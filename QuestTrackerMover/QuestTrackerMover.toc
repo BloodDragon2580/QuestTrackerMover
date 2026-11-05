@@ -1,6 +1,6 @@
-## Interface: 120100, 120007, 120005, 120105
+## Interface: 120100, 120007, 120005, 120105, 120107
 ## Title: |cffd6266cQuestTrackerMover|r
-## Version: 14.4
+## Version: 14.5
 ## Author: BloodDragon2580
 ## Notes: With this Addon you can move the Quest Tracker Frame.
 ## SavedVariables: QuestTrackerMoverDB
